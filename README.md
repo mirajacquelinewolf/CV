@@ -1,93 +1,41 @@
 # CV
-I am open to work
 
+# Hello and welcome to my GitHub!
 
-MIRA JACQUELINE WOLF
+Feel free to explore my CV and projects. If you know of an opportunity that might be a good fit, I'd love to hear from you.
 
-Open to a junior role in:
-IT Operations | Application Infrastructure | DevOps
+I'm looking for an environment where I can put my intellectual curiosity, problem-solving skills and passion for continuous learning to good use. I enjoy exploring complex subjects, connecting ideas across different fields and challenging myself to learn things outside my comfort zone.
 
-Contact:
-Czech Republic, České Budějovice
-mira.jacqueline.wolf@gmail.com
+### CI/CD is more than a workflow – it's my real-life philosophy.
 
-PROFESSIONAL SUMMARY
-IT professional with practical experience in an international DevOps environment and an upcoming Bachelor's degree. Experienced in supporting technical workflows, working with cloud-related technologies and contributing to DevOps processes.
-Strong foundation in Linux command-line operations, Git, Python, Bash and containerization concepts. Familiar with cloud infrastructure, Infrastructure as Code and CI/CD workflows.
-Analytical and solution-oriented, with a strong ability to acquire new technical knowledge, understand complex systems and approach technical challenges systematically. Particularly interested in Linux system administration, middleware technologies, application infrastructure and automation.
+Constantly integrating knowledge, deploying new skills, learning from failed builds and shipping improved versions of myself.
 
-TECHNICAL SKILLS
+If I were a GitHub repository, my commit history might look something like this:
 
-Operating Systems & Scripting
-Linux – basic command-line operations and system fundamentals
-Python – programming fundamentals, scripting and data structures
-Bash / Shell – foundational scripting knowledge
-Cloud & Infrastructure as Code
-AWS – foundational cloud knowledge, Cloud Practitioner
-Terraform – introductory practical experience with Infrastructure as Code
-DevOps & CI/CD
-Git & GitHub – version control and repository workflows
-Jenkins – introductory practical exposure to CI/CD pipelines
-Docker – introductory exposure to containerization
-Kubernetes – introductory exposure to container orchestration
-Networking
-TCP/IP, DNS, HTTP/HTTPS, SSH – foundational knowledge
-Tools & Development Environment
-Jira, Slack, Visual Studio Code
-YAML, Markdown
-Databases
-SQL, PostgreSQL – foundational knowledge
+```text
+[commit 01] Married a Muslim.
+[commit 02] Never mind. Isn't feminism fun?
+[commit 03] Uh-oh. Tradwives hate me now.
+[commit 04] Let's study religions, challenge stereotypes,
+            defend Muslims, embrace feminism,
+            preserve my artistic vision,
+            and learn DevOps. All at once.
+[commit 05] ChatGPT just warned me I might want to slow down.
+[commit 06] Let's start playing guitar, too.
+[commit 07] Turns out I have ADHD and a high IQ.
+            Apparently, that's quite a combination.
+```
 
-RELEVANT PROFESSIONAL EXPERIENCE
+**Still a work in progress. No final release planned.**
 
-DevOps Team Experience
-Shaheer Technologies | London, UK
-1 year experience
-Worked within an international DevOps team, gaining practical exposure to cloud infrastructure, automation and software delivery workflows.
-Worked with AWS, Linux and Terraform in the context of infrastructure and operational processes.
-Used Git and GitHub for version control and collaborative development workflows.
-Gained practical exposure to Jenkins and CI/CD concepts.
-Used Python in the context of programming and technical workflows.
-Familiarized myself with Docker and Kubernetes, including containerization and container orchestration concepts.
-Worked with Jira and Slack for task management, team communication and agile collaboration.
-Used Visual Studio Code as a development environment.
-Developed an understanding of Infrastructure as Code, application deployment and modern DevOps practices.
+### A few fun facts about me
 
-EDUCATION
+- I learned the entire human skeletal anatomy in Latin purely out of curiosity.
+- I'm an oil painter with a passion for surrealism and symbolism.
+- I enjoy learning programming languages almost as much as natural languages.
+- I find the intersection of technology, creativity and human behaviour fascinating.
+- I tend to fall down research rabbit holes whenever something catches my interest.
 
-Bachelor's Degree
-JČU, České Budějovice
+### Let's connect!
 
-Relevant academic courses:
-Algorithms and Data Structures
-Data Processing with Python
-Information Systems and IT Networks
-Additional independent technical training in Linux, DevOps and cloud technologies
-Python Programming – Professional Retraining Course
-Python programming fundamentals
-Data structures and algorithms
-Functions, control flow and object-oriented programming fundamentals
-Data processing and basic automation
-
-LANGUAGES
-
-Czech – C2
-English – C1
-Italian – B1
-German, Spanish, French – A1
-
-PROFESSIONAL STRENGTHS
-
-Analytical and structured problem-solving
-Fast acquisition of new technical knowledge
-Independent learning and research
-Effective communication in international teams
-Project coordination and prioritization
-Adaptability and attention to detail
-
-PROFESSIONAL MOTIVATION
-
-I am highly motivated to further develop my career in IT infrastructure, Linux administration and cloud technologies. My previous experience within an international DevOps team introduced me to cloud infrastructure, automation and modern software delivery practices, strengthening my interest in understanding how complex systems operate, communicate and remain reliable.
-I am particularly interested in expanding my practical knowledge of enterprise application environments, middleware platforms, containerization and infrastructure automation.
-I bring a combination of technical curiosity, analytical thinking, adaptability and a strong commitment to continuous learning. I enjoy understanding complex problems, exploring new technologies and finding structured, effective solutions.
-I am looking for an opportunity to contribute to a collaborative technical team, learn from experienced professionals and gradually develop into an independent and reliable IT infrastructure specialist.
+If you have an interesting project, a challenging problem or a promising opportunity, feel free to reach out. I promise to bring a fresh perspective, enthusiasm for problem-solving and a rather unusual collection of fun facts.
